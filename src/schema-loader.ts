@@ -112,7 +112,7 @@ export class OpenAPISchemaLoader {
       if (schema.components.schemas) {
         const schemaNames = Object.keys(schema.components.schemas);
         if (schemaNames.length > 0) {
-          console.log(`Found ${schemaNames.length} schema definitions: ${schemaNames.slice(0, 5).join(', ')}${schemaNames.length > 5 ? '...' : ''}`);
+          console.error(`Found ${schemaNames.length} schema definitions: ${schemaNames.slice(0, 5).join(', ')}${schemaNames.length > 5 ? '...' : ''}`);
         }
       }
     }

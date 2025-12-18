@@ -1,0 +1,30 @@
+{
+  "base_url": "https://service.xmpt.us",
+  "username": "your_username",
+  "password": "your_password",
+  
+  /* The following will be auto-populated by the agent after successful login */
+  "session_id": null,
+  "csrf_token": null,
+  
+  /* Agent-specific settings */
+  "default_expiration_alert_days": 30,
+  "auto_refresh_reference_data": true,
+  "log_level": "INFO",
+  
+  /* Integration settings */
+  "enable_certificate_sync": false,
+  "certificate_sync_interval_hours": 24,
+  "integration_endpoints": {
+    "ceretax": {
+      "enabled": false,
+      "api_key": null,
+      "endpoint": null
+    },
+    "other_system": {
+      "enabled": false,
+      "api_key": null,
+      "endpoint": null
+    }
+  }
+}
